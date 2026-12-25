@@ -1,0 +1,132 @@
+Success
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.tarifdefteri/.ui.MainActivity
+TotalTime: 3939
+WaitTime: 3955
+Complete
+tap resource-id=com.dragony.tarifdefteri:id/tarif_search at 179 138
+typed into tarif_search -> 'merc'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_search_clear at 276 138
+tap resource-id=com.dragony.tarifdefteri:id/tarif_main_sort at 220 252
+tap resource-id=com.dragony.tarifdefteri:id/tarif_card_fav at 128 309
+tap resource-id=com.dragony.tarifdefteri:id/tarif_card_title at 87 434
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_servings at 160 559
+servings typed: '8'
+tap resource-id=com.dragony.tarifdefteri:id/tarif_dlg_ok at 220 368
+tap content-desc=Add to shopping list at 160 227
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_detail_shop
+tap resource-id=com.dragony.tarifdefteri:id/tarif_shop_copy at 229 589
+clipboard check skipped
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_cook at 160 600
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_ingredients
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_close
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.EditRecipeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.tarifdefteri/.ui.EditRecipeActivity
+TotalTime: 1261
+WaitTime: 1268
+Complete
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_title at 160 355
+typed into tarif_edit_title -> 'Test Pankek'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_servings at 63 541
+typed into tarif_edit_servings -> '2'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_prep at 159 366
+typed into tarif_edit_prep -> '10'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_cook at 256 366
+typed into tarif_edit_cook -> '15'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_ingredients at 160 617
+lines into tarif_edit_ingredients -> '2 su bardagi un\n1 adet yumurta\n500 g sut\nTuz\n'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_steps at 160 626
+lines into tarif_edit_steps -> 'Hepsini karistir\nTavada 5 dakika pisir\n'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_notes at 160 586
+typed into tarif_edit_notes -> 'Not deneme'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_save at 260 54
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_servings at 161 559
+tap resource-id=com.dragony.tarifdefteri:id/tarif_dlg_ok at 220 368
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.tarifdefteri/.ui.SettingsActivity
+TotalTime: 1228
+WaitTime: 1232
+Complete
+Success
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.tarifdefteri/.ui.MainActivity
+TotalTime: 1575
+WaitTime: 1583
+Complete
+tap resource-id=com.dragony.tarifdefteri:id/tarif_search at 179 138
+typed into tarif_search -> 'merc'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_search_clear at 276 138
+tap resource-id=com.dragony.tarifdefteri:id/tarif_main_sort at 236 252
+tap resource-id=com.dragony.tarifdefteri:id/tarif_card_fav at 128 309
+tap resource-id=com.dragony.tarifdefteri:id/tarif_card_title at 87 434
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_servings at 161 559
+servings typed: '8'
+tap resource-id=com.dragony.tarifdefteri:id/tarif_dlg_ok at 220 368
+tap content-desc=Alışveriş listesine aktar at 160 340
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_detail_shop
+tap resource-id=com.dragony.tarifdefteri:id/tarif_shop_copy at 229 589
+clipboard check skipped
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_cook at 160 600
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_next
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_ingredients
+NOT FOUND resource-id=com.dragony.tarifdefteri:id/tarif_cook_close
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.EditRecipeActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.tarifdefteri/.ui.EditRecipeActivity
+TotalTime: 1354
+WaitTime: 1358
+Complete
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_title at 160 355
+typed into tarif_edit_title -> 'Test Pankek'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_servings at 63 539
+typed into tarif_edit_servings -> '2'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_prep at 159 366
+typed into tarif_edit_prep -> '10'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_cook at 256 366
+typed into tarif_edit_cook -> '15'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_ingredients at 160 617
+lines into tarif_edit_ingredients -> '2 su bardagi un\n1 adet yumurta\n500 g sut\nTuz\n'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_steps at 160 626
+lines into tarif_edit_steps -> 'Hepsini karistir\nTavada 5 dakika pisir\n'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_notes at 160 567
+typed into tarif_edit_notes -> 'Not deneme'
+keyboard hidden
+tap resource-id=com.dragony.tarifdefteri:id/tarif_edit_save at 253 54
+tap resource-id=com.dragony.tarifdefteri:id/tarif_detail_servings at 161 559
+tap resource-id=com.dragony.tarifdefteri:id/tarif_dlg_ok at 220 368
+Starting: Intent { cmp=com.dragony.tarifdefteri/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.tarifdefteri/.ui.SettingsActivity
+TotalTime: 1247
+WaitTime: 1251
+Complete
