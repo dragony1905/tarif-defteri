@@ -74,7 +74,9 @@ for mode in no yes; do
   log "servings typed: $(text_of tarif_dlg_number_input)"
   tap_id tarif_dlg_ok; sleep 2; shot detail-8-$mode 1
   swipe_up; shot detail2-$mode 2; swipe_up; shot detail3-$mode 2
-  find_id tarif_detail_shop; tap_id tarif_detail_shop; shot shop-$mode 2
+  find_id tarif_detail_shop || { cp smoke-out/ui.xml smoke-out/detail-dump-$mode.xml; adb shell input swipe 160 250 160 500 400; sleep 1; adb shell input swipe 160 250 160 500 400; sleep 1; }
+  if [ $mode = yes ]; then tap_attr content-desc "Alışveriş listesine aktar"; else tap_attr content-desc "Add to shopping list"; fi
+  tap_id tarif_detail_shop; shot shop-$mode 2
   tap_id tarif_shop_copy; sleep 2; shot shop-copied-$mode 1
   log "clipboard check skipped"
   # cook mode
