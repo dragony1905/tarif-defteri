@@ -35,16 +35,18 @@ object TarifPhotos {
      * Copies the picked image (Photo Picker uri) into the app, scaled down. Returns the new file
      * name, or null when the image could not be read. Call off the main thread.
      */
-    fun importFromUri(ctx: Context, uri: Uri, recipeId: String): String? = try {
-        val bmp = decodeScaled(ctx, uri) ?: return null
-        val name = newName(recipeId)
-        file(ctx, name).outputStream().use { bmp.compress(Bitmap.CompressFormat.JPEG, QUALITY, it) }
-        bmp.recycle()
-        name
-    } catch (e: Exception) {
-        null
-    } catch (e: OutOfMemoryError) {
-        null
+    fun importFromUri(ctx: Context, uri: Uri, recipeId: String): String? {
+        return try {
+            val bmp = decodeScaled(ctx, uri) ?: return null
+            val name = newName(recipeId)
+            file(ctx, name).outputStream().use { bmp.compress(Bitmap.CompressFormat.JPEG, QUALITY, it) }
+            bmp.recycle()
+            name
+        } catch (e: Exception) {
+            null
+        } catch (e: OutOfMemoryError) {
+            null
+        }
     }
 
     private fun decodeScaled(ctx: Context, uri: Uri): Bitmap? {
