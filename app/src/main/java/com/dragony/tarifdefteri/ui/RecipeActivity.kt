@@ -44,7 +44,7 @@ class RecipeActivity : TarifBaseActivity(), TarifDialogs.ToastHost {
         private const val STATE_TOUCHED = "tarif_detail_state_touched"
         private const val STATE_GATHERED = "tarif_detail_state_gathered"
         private const val HERO_DP = 280
-        private val PRESETS = listOf(1, 2, 4, 6, 8, 10, 12)
+        private val PRESETS = listOf(1, 2, 4, 6, 8, 10)
 
         fun intent(ctx: Context, id: String): Intent =
             Intent(ctx, RecipeActivity::class.java).putExtra(EXTRA_ID, id)

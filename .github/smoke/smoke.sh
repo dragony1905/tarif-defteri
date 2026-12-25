@@ -44,6 +44,7 @@ hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then
 type_in() { tap_id "$1"; sleep 1; adb shell input text "$(echo "$2" | sed 's/ /%s/g')"; sleep 1; log "typed into $1 -> $(text_of $1)"; }
 # several lines: "a|b|c" -> each line then Enter
 type_lines() { tap_id "$1"; sleep 1; IFS='|' read -ra L <<< "$2"; for x in "${L[@]}"; do adb shell input text "$(echo "$x" | sed 's/ /%s/g')"; adb shell input keyevent 66; done; sleep 1; log "lines into $1 -> $(text_of $1)"; }
+find_id() { for k in 1 2 3 4 5 6; do if exists_id "$1"; then return 0; fi; adb shell input swipe 160 500 160 250 400; sleep 1; done; return 1; }
 exists_id() { dump; grep -q "resource-id=\"$P:id/$1\"" smoke-out/ui.xml; }
 swipe_up() { adb shell input swipe 160 560 160 120 300; }
 swipe_down() { adb shell input swipe 160 120 160 560 300; }
@@ -73,7 +74,7 @@ for mode in no yes; do
   log "servings typed: $(text_of tarif_dlg_number_input)"
   tap_id tarif_dlg_ok; sleep 2; shot detail-8-$mode 1
   swipe_up; shot detail2-$mode 2; swipe_up; shot detail3-$mode 2
-  tap_id tarif_detail_shop; shot shop-$mode 2
+  find_id tarif_detail_shop; tap_id tarif_detail_shop; shot shop-$mode 2
   tap_id tarif_shop_copy; sleep 2; shot shop-copied-$mode 1
   log "clipboard check skipped"
   # cook mode
@@ -90,6 +91,7 @@ for mode in no yes; do
   shot edit-new-$mode 1
   type_in tarif_edit_title "Test Pankek"
   hide_kb
+  find_id tarif_edit_servings; shot edit-numbers-$mode 1
   type_in tarif_edit_servings "2"
   hide_kb
   type_in tarif_edit_prep "10"
@@ -97,12 +99,13 @@ for mode in no yes; do
   type_in tarif_edit_cook "15"
   hide_kb
   shot edit-top-$mode 1
-  swipe_up; sleep 1
+  find_id tarif_edit_ingredients
   type_lines tarif_edit_ingredients "2 su bardagi un|1 adet yumurta|500 g sut|Tuz"
   hide_kb; shot edit-ingr-$mode 1
-  swipe_up; sleep 1
+  find_id tarif_edit_steps
   type_lines tarif_edit_steps "Hepsini karistir|Tavada 5 dakika pisir"
   hide_kb
+  find_id tarif_edit_notes
   type_in tarif_edit_notes "Not deneme"
   hide_kb; shot edit-steps-$mode 1
   swipe_down; swipe_down; swipe_down; swipe_down; sleep 1

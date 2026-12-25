@@ -28,6 +28,7 @@ import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import androidx.annotation.ColorInt
 import androidx.annotation.DrawableRes
@@ -208,7 +209,7 @@ object TarifDialogs {
         })
         refresh()
 
-        val dialog = newDialog(activity, root)
+        val dialog = newDialog(activity, ScrollView(activity).apply { isFillViewport = true; overScrollMode = View.OVER_SCROLL_NEVER; isVerticalScrollBarEnabled = false; addView(root) })
         // Let the box take focus and bring up the number keyboard by itself.
         dialog.window?.let { w ->
             w.clearFlags(
